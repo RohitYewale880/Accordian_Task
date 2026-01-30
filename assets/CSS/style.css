@@ -1,0 +1,47 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+.main h4{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    margin: 0px;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: all 0.4s ease-in-out;
+    position: relative;
+}
+
+h4.Head::before{
+    content: "+";
+    position: absolute;
+    right: 20px;
+    top: 8px;
+}
+
+h4.Head.active::before{
+    content: "-";
+    right: 20px;
+}
+
+.main h4.active{
+    background-color: orange;
+}
+
+.main h4:is(:active, :hover, :focus) {
+    background-color: orange;
+}
+
+.main p{
+    margin: 0px;
+    border: 1px solid black;
+    padding: 10px;
+    display: none;
+}
+
+.main h4.active + p{
+    display: block;
+}
